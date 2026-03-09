@@ -664,9 +664,9 @@ JOPLIN_API_TOKEN=your_token                   # optional, for Joplin notes
 
 ## License
 
-MIT (see LICENSE file)
+Proprietary — Copyright (c) 2025-2026 Quantum Encoding Europe Limited. All rights reserved. See [LICENSE](LICENSE) file.
 
-Made with care by Quantum Encoding Ltd
+Made with care by Quantum Encoding Europe Limited
 GitHub: [quantum-encoding](https://github.com/quantum-encoding)
 Email: info@quantumencoding.io
 Powered by Grok (xAI) + Built by Claude (Anthropic) + SurrealDB
